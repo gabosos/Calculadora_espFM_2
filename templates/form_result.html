@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Resultados del formulario</title>
+  <link rel="stylesheet" href="../../static/css/style.css">
+</head>
+<body>
+  <main class="container">
+    <h1>Datos recibidos</h1>
+
+    <section class="result">
+      <p><strong>Nombre:</strong> {{ name }}</p>
+      <p><strong>Email:</strong> {{ email }}</p>
+      <p><strong>Dirección:</strong> {{ address }}</p>
+      <p><strong>Fecha de visita:</strong> {{ date }}</p>
+    </section>
+
+    <a href="{{ url_for('form') }}" class="button">Volver al formulario</a>
+  </main>
+</body>
+</html>
